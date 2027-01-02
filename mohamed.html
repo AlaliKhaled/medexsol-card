@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Mohamed Wahba — Medexsol</title>
+<meta name="description" content="Mohamed Wahba, Product Manager at Medexsol — Your MedTech Partner in Saudi Arabia." />
+<meta name="theme-color" content="#222b79" />
+<link rel="icon" href="/assets/favicon-32.png" type="image/png" sizes="32x32" />
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+<link rel="canonical" href="https://medexsol-card.vercel.app/mohamed" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://medexsol-card.vercel.app/mohamed" />
+<meta property="og:title" content="Mohamed Wahba — Medexsol" />
+<meta property="og:description" content="Product Manager at Medexsol · Your MedTech Partner in Saudi Arabia." />
+<meta property="og:image" content="https://medexsol-card.vercel.app/assets/og-mohamed.jpg" />
+<meta property="og:image:secure_url" content="https://medexsol-card.vercel.app/assets/og-mohamed.jpg" />
+<meta property="og:image:type" content="image/jpeg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Medexsol — Mohamed Wahba" />
+<meta property="og:locale" content="en_US" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Mohamed Wahba — Medexsol" />
+<meta name="twitter:description" content="Product Manager at Medexsol · Your MedTech Partner in Saudi Arabia." />
+<meta name="twitter:image" content="https://medexsol-card.vercel.app/assets/og-mohamed.jpg" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --navy: #222b79;
+    --navy-deep: #161c52;
+    --olive: #707d35;
+    --olive-soft: #eef0e2;
+    --ink: #1a1d33;
+    --muted: #6b6f86;
+    --line: #e4e6ef;
+    --bg: #f4f5f9;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    font-family: "Manrope", "IBM Plex Sans Arabic", system-ui, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    padding: 0 0 32px;
+  }
+  .ar { font-family: "IBM Plex Sans Arabic", sans-serif; }
+
+  .card { width: 100%; max-width: 440px; }
+
+  /* header band */
+  .hero {
+    position: relative;
+    background: var(--navy);
+    padding: 28px 24px 134px;
+    overflow: hidden;
+  }
+  .hero::before {               /* ECG line echoing the logo */
+    content: "";
+    position: absolute; inset: auto -10% 26px -10%;
+    height: 60px;
+    background:
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 60' preserveAspectRatio='none'%3E%3Cpath d='M0 40 H150 L162 40 L172 12 L184 54 L194 26 L202 40 H400' fill='none' stroke='%23ffffff' stroke-opacity='.13' stroke-width='2'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+  }
+  .hero::after {
+    content: "";
+    position: absolute; left: 0; right: 0; bottom: 0; height: 4px;
+    background: var(--olive);
+  }
+  .lang {
+    position: absolute; top: 14px; right: 14px; z-index: 2;
+    padding: 6px 13px;
+    border: 1px solid rgba(255,255,255,.35); border-radius: 999px;
+    background: rgba(255,255,255,.08);
+    color: #fff; font: 600 13px "IBM Plex Sans Arabic", "Manrope", sans-serif;
+    cursor: pointer;
+  }
+  .lang:active { background: rgba(255,255,255,.2); }
+  [dir="rtl"] body, [dir="rtl"] .save { font-family: "IBM Plex Sans Arabic", "Manrope", sans-serif; }
+  [dir="rtl"] .label-row { letter-spacing: 0; }
+  [dir="rtl"] .row .go { transform: scaleX(-1); }
+  .row .s[dir="ltr"] { text-align: start; }
+  [dir="rtl"] .row .s[dir="ltr"] { text-align: right; }
+  .hero img.logo { position: relative; height: 34px; width: auto; display: block; margin: 0 auto; }
+
+  /* identity */
+  .id {
+    position: relative;
+    margin: -56px 20px 0;
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    padding: 0 22px 22px;
+    text-align: center;
+  }
+  .avatar {
+    width: 104px; height: 104px;
+    margin: -52px auto 14px;
+    border-radius: 50%;
+    background: #fff;
+    border: 4px solid #fff;
+    outline: 2px solid var(--olive);
+    display: grid; place-items: center;
+    font-weight: 800; font-size: 34px; letter-spacing: 1px;
+    color: var(--navy);
+  }
+  .avatar img { width: 74%; height: auto; display: block; }
+  h1 { font-size: 23px; font-weight: 800; color: var(--navy-deep); letter-spacing: -.2px; }
+  .name-ar { font-size: 16px; color: var(--muted); margin-top: 2px; }
+  .role {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 6px 14px;
+    border-radius: 999px;
+    background: var(--olive-soft);
+    color: #4f5a1f;
+    font-size: 13px; font-weight: 700;
+  }
+  .org { margin-top: 10px; font-size: 13.5px; color: var(--muted); line-height: 1.5; }
+  .org b { color: var(--ink); font-weight: 700; }
+
+  /* actions */
+  .actions { padding: 18px 20px 0; display: grid; gap: 10px; }
+  .save {
+    display: flex; align-items: center; justify-content: center; gap: 10px;
+    width: 100%;
+    padding: 16px;
+    border: 0; border-radius: 14px;
+    background: var(--navy);
+    color: #fff;
+    font: inherit; font-size: 15.5px; font-weight: 700;
+    cursor: pointer;
+    transition: background .15s;
+  }
+  .save:active { background: var(--navy-deep); }
+  .save svg { width: 20px; height: 20px; }
+
+  .label-row {
+    margin: 10px 2px 0;
+    font-size: 11.5px; font-weight: 700; letter-spacing: 1.4px;
+    text-transform: uppercase; color: var(--muted);
+  }
+
+  .row {
+    display: flex; align-items: center; gap: 14px;
+    padding: 13px 14px;
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    text-decoration: none; color: var(--ink);
+    transition: border-color .15s, transform .15s;
+  }
+  .row:active { transform: scale(.985); border-color: var(--navy); }
+  .row .ico {
+    flex: none;
+    width: 42px; height: 42px; border-radius: 11px;
+    display: grid; place-items: center;
+    color: #fff;
+  }
+  .row .ico svg { width: 21px; height: 21px; }
+  .row .txt { flex: 1; min-width: 0; }
+  .row .t { display: block; font-size: 14.5px; font-weight: 700; }
+  .row .s {
+    display: block; margin-top: 1px;
+    font-size: 12.5px; color: var(--muted);
+    white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  }
+  .row .go { flex: none; width: 16px; height: 16px; color: #b3b6c8; }
+
+  .i-mail { background: var(--navy); }
+  .i-in   { background: #0a66c2; }
+  .i-web  { background: var(--olive); }
+  .i-map  { background: #1f8f5f; }
+  .i-call { background: var(--navy-deep); }
+  .i-wa   { background: #25d366; }
+
+  footer { margin-top: 26px; text-align: center; font-size: 12px; color: var(--muted); }
+  footer a { color: inherit; text-decoration: none; }
+  footer a b { color: var(--navy); }
+  footer .copy { margin-top: 6px; opacity: .8; }
+</style>
+</head>
+<body>
+  <main class="card">
+    <header class="hero">
+      <button class="lang" id="lang" type="button" aria-label="Switch language">العربية</button>
+      <img class="logo" src="assets/logo-white.svg" alt="Medexsol" width="200" height="42" />
+    </header>
+
+    <section class="id">
+      <div class="avatar"><img src="assets/logo-icon.svg" alt="Medexsol" width="502" height="502" /></div>
+      <h1 data-i="name">Mohamed Wahba</h1>
+      <div class="name-ar" data-i="name2">محمد وهبه</div>
+      <div class="role" data-i="role">Product Manager</div>
+      <p class="org" data-i="org" data-html><b>Medexsol</b> — Express Medical Solutions Co.<br />Your MedTech Partner in Saudi Arabia</p>
+    </section>
+
+    <div class="actions">
+      <button class="save" id="saveContact" type="button">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><line x1="19" y1="8" x2="19" y2="14"/><line x1="22" y1="11" x2="16" y2="11"/></svg>
+        <span data-i="save">Save Contact</span>
+      </button>
+
+      <div class="label-row" data-i="touch">Get in touch</div>
+
+      <a class="row" href="tel:+966506618144">
+        <span class="ico i-call"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56a1.02 1.02 0 00-1.04.24l-1.57 1.97c-2.83-1.35-5.48-3.9-6.89-6.83l1.95-1.66c.27-.28.35-.67.24-1.02-.37-1.11-.56-2.3-.56-3.53 0-.54-.45-.99-.99-.99H4.19C3.65 3 3 3.24 3 3.99 3 13.28 10.73 21 20.01 21c.71 0 .99-.63.99-1.18v-3.45c0-.54-.45-.99-.99-.99z"/></svg></span>
+        <span class="txt"><span class="t" data-i="call">Call</span><span class="s" dir="ltr">+966 50 661 8144</span></span>
+        <svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg>
+      </a>
+
+      <a class="row" href="https://wa.me/966506618144" target="_blank" rel="noopener">
+        <span class="ico i-wa"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.945C.16 5.335 5.495 0 12.05 0a11.82 11.82 0 018.413 3.488 11.82 11.82 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.54-3.87c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.82 9.82 0 001.519 5.256l-.999 3.648 3.969-1.003zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.372-.025-.521-.074-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg></span>
+        <span class="txt"><span class="t" data-i="wa">WhatsApp</span><span class="s" dir="ltr">+966 50 661 8144</span></span>
+        <svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg>
+      </a>
+
+      <a class="row" href="mailto:Mohamed.Wahba@medexsol.com">
+        <span class="ico i-mail"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
+        <span class="txt"><span class="t" data-i="email">Email</span><span class="s" dir="ltr">Mohamed.Wahba@medexsol.com</span></span>
+        <svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg>
+      </a>
+
+      <a class="row" href="https://www.linkedin.com/in/mohamed-wahba-9169b491" target="_blank" rel="noopener">
+        <span class="ico i-in"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45z"/></svg></span>
+        <span class="txt"><span class="t" data-i="in">LinkedIn</span><span class="s" data-i="inname">Mohamed Wahba</span></span>
+        <svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg>
+      </a>
+
+      <a class="row" href="https://medexsol.com" target="_blank" rel="noopener">
+        <span class="ico i-web"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span>
+        <span class="txt"><span class="t" data-i="web">Website</span><span class="s" dir="ltr">medexsol.com</span></span>
+        <svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg>
+      </a>
+
+      <a class="row" href="https://maps.app.goo.gl/ZCFVuYdJkp71Vw1c7" target="_blank" rel="noopener">
+        <span class="ico i-map"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
+        <span class="txt"><span class="t" data-i="loc">Office Location</span><span class="s" data-i="city">Riyadh, Saudi Arabia</span></span>
+        <svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg>
+      </a>
+    </div>
+
+    <footer>
+      <a href="https://nfcproject-delta.vercel.app/en" target="_blank" rel="noopener" data-i="nfc" data-html>NFC card by <b>NFC Connect</b></a>
+      <div class="copy">© <span id="yr"></span> <span data-i="co">Medexsol</span></div>
+    </footer>
+  </main>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  const T = {
+    en: { name:'Mohamed Wahba', name2:'محمد وهبه', role:'Product Manager',
+      org:'<b>Medexsol</b> — Express Medical Solutions Co.<br />Your MedTech Partner in Saudi Arabia',
+      save:'Save Contact', touch:'Get in touch', call:'Call', wa:'WhatsApp', email:'Email',
+      in:'LinkedIn', inname:'Mohamed Wahba', web:'Website', loc:'Office Location',
+      city:'Riyadh, Saudi Arabia', nfc:'NFC card by <b>NFC Connect</b>', co:'Medexsol',
+      title:'Mohamed Wahba — Medexsol', btn:'العربية' },
+    ar: { name:'محمد وهبه', name2:'Mohamed Wahba', role:'مدير المنتجات',
+      org:'<b>ميدكسول</b> — Medexsol<br />شريكك في التقنيات الطبية في المملكة العربية السعودية',
+      save:'حفظ جهة الاتصال', touch:'تواصل معي', call:'اتصال', wa:'واتساب', email:'البريد الإلكتروني',
+      in:'لينكدإن', inname:'محمد وهبه', web:'الموقع الإلكتروني', loc:'موقع المكتب',
+      city:'الرياض، المملكة العربية السعودية', nfc:'بطاقة NFC من <b>NFC Connect</b>', co:'ميدكسول',
+      title:'محمد وهبه — ميدكسول', btn:'English' }
+  };
+  function setLang(l) {
+    const t = T[l];
+    document.documentElement.lang = l;
+    document.documentElement.dir = l === 'ar' ? 'rtl' : 'ltr';
+    document.querySelectorAll('[data-i]').forEach(el => {
+      const v = t[el.dataset.i];
+      if (el.hasAttribute('data-html')) el.innerHTML = v; else el.textContent = v;
+    });
+    document.title = t.title;
+    document.getElementById('lang').textContent = t.btn;
+    try { localStorage.setItem('lang', l); } catch (e) {}
+  }
+  let saved = null;
+  try { saved = localStorage.getItem('lang'); } catch (e) {}
+  setLang(saved || ((navigator.language || '').startsWith('ar') ? 'ar' : 'en'));
+  document.getElementById('lang').addEventListener('click', () =>
+    setLang(document.documentElement.lang === 'ar' ? 'en' : 'ar'));
+
+  const vcard = [
+    'BEGIN:VCARD',
+    'VERSION:3.0',
+    'N:Wahba;Mohamed;;;',
+    'FN:Mohamed Wahba',
+    'ORG:Medexsol',
+    'TITLE:Product Manager',
+    'TEL;TYPE=CELL,VOICE:+966506618144',
+    'EMAIL;TYPE=WORK,INTERNET:Mohamed.Wahba@medexsol.com',
+    'URL;TYPE=WORK:https://medexsol.com',
+    'URL;TYPE=LinkedIn:https://www.linkedin.com/in/mohamed-wahba-9169b491',
+    'ADR;TYPE=WORK:;;;Riyadh;;;Saudi Arabia',
+    'NOTE:Medexsol — Your MedTech Partner in Saudi Arabia',
+    'END:VCARD'
+  ].join('\r\n');
+
+  document.getElementById('saveContact').addEventListener('click', function () {
+    const blob = new Blob([vcard], { type: 'text/vcard;charset=utf-8' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url; a.download = 'Mohamed-Wahba.vcf';
+    document.body.appendChild(a); a.click(); document.body.removeChild(a);
+    setTimeout(() => URL.revokeObjectURL(url), 1500);
+  });
+</script>
+</body>
+</html>
